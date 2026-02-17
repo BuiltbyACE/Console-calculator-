@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\elija\\source\\repos\\Console Calculator\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7F42F69B-FE05-403A-935A-EF64D569002D}|Console Calculator\\Console Calculator.vcxproj|C:\\Users\\elija\\source\\repos\\Console Calculator\\Console Calculator\\Console Calculator.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7F42F69B-FE05-403A-935A-EF64D569002D}|Console Calculator\\Console Calculator.vcxproj|solutionrelative:Console Calculator\\Console Calculator.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Console Calculator.cpp",
+              "DocumentMoniker": "C:\\Users\\elija\\source\\repos\\Console Calculator\\Console Calculator\\Console Calculator.cpp",
+              "RelativeDocumentMoniker": "Console Calculator\\Console Calculator.cpp",
+              "ToolTip": "C:\\Users\\elija\\source\\repos\\Console Calculator\\Console Calculator\\Console Calculator.cpp",
+              "RelativeToolTip": "Console Calculator\\Console Calculator.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-13T10:05:18.647Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
